@@ -1,0 +1,7 @@
+# Style Representation
+Style of an image is represented in terms of local image structures captured at different scales. Deep convolution neural networks captures local image structures at different scales as the receptive field size increases with increasing depth of the network hierarchy. With increase in depth, the network can learn the representation of bigger and more complex local image structures. The style representation simply computes correlations between different types of neurons in the network.
+
+
+# Style Transfer
+The principle of style transfer is based on seperability of content and style representations by CNNs. Using this, while the style of an image can be copied to another image while maintaining the content of the destination image. There are two components in style transfer one maintains the content of the original image while the other make sure the style matches with that provided by the artwork or style generator. The two components are simulaneously optimized by designing a loss function which makes sure that original content is retained and style matches with the style from the artwork.  
+The Deep Convolution Neural Networks performing highly for tasks like object recognition have this ability to separate content from style in natural images. 
